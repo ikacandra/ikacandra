@@ -1,0 +1,6 @@
+numpy>=1.22
+matplotlib>=3.5
+scikit-learn>=1.0
+torch>=2.0
+torchvision>=0.15
+ipykernel>=6.0

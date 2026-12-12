@@ -1,0 +1,7 @@
+# Dataset yang diunduh dan model yang disimpan oleh notebook
+data/
+*.pt
+
+# Environment dan file sementara
+.venv/
+.ipynb_checkpoints/
